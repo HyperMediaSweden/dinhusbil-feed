@@ -713,6 +713,29 @@
   "url": "https://dinhusbil.nu/husbilar?item=f4bd8fb3-3362-4bb9-9011-c720a4014e74"
  },
  {
+  "vehicle_id": "1728114",
+  "title": "Carthago CHIC C-LINE I 4.9 LE/L",
+  "make": "Carthago",
+  "model": "CHIC C-LINE I 4.9 LE/L",
+  "year": 2019,
+  "body_style": "Helintegrerad",
+  "condition": "Begagnad",
+  "mileage": "7600 mil",
+  "fuel_type": "Diesel",
+  "transmission": "Automat",
+  "beds": 3,
+  "price": "1 249 000 SEK",
+  "regular_price": "",
+  "campaign": "",
+  "text": "2019 · Begagnad · 7600 mil · Diesel · Automat",
+  "length": "777 cm",
+  "details": "Längd 777 cm · 3 sovplatser · Årsmodell 2019 · Begagnad · 7600 mil · Diesel · Automat",
+  "region": "Jönköping",
+  "image_url": "https://hypermediasweden.github.io/dinhusbil-feed/img/1728114.jpg",
+  "image_url_original": "https://dinhusbil.dso.empori.se/i/UserFiles/Products/5158/3498005.jpg?mw=1150&mh=768&q=99&sf=1&bc=246,246,246",
+  "url": "https://dinhusbil.nu/husbilar?item=c25fa423-f5a0-47a6-82a2-8ef8e4553883"
+ },
+ {
   "vehicle_id": "1731212",
   "title": "Bürstner Lyseo Gallery",
   "make": "Bürstner",
@@ -962,7 +985,7 @@
   "details": "Längd 780 cm · 3 sovplatser · Årsmodell 2027 · Ny · 0 mil · Diesel · Automat",
   "region": "Jönköping",
   "image_url": "https://hypermediasweden.github.io/dinhusbil-feed/img/1725460.jpg",
-  "image_url_original": "https://dinhusbil.dso.empori.se/i/UserFiles/Products/5090/3373829.jpg?mw=1150&mh=768&q=99&sf=1&bc=246,246,246",
+  "image_url_original": "https://dinhusbil.dso.empori.se/i/UserFiles/Products/5090/3497776.jpg?mw=1150&mh=768&q=99&sf=1&bc=246,246,246",
   "url": "https://dinhusbil.nu/husbilar?item=d6d9c5d1-d132-4d98-80d1-016d4a5150cb"
  }
 ]
