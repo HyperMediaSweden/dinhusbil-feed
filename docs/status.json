@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 09:28",
+ "updated": "2026-12-05 19:03",
  "source": "https://dinhusbil.dso.empori.se/dsoApi/v1/objects",
  "feeds": {
   "Frillesås": {
@@ -18,7 +18,7 @@
    "json": "feed-vaxjo.json"
   },
   "Bockara": {
-   "count": 31,
+   "count": 32,
    "xml": "feed-bockara.xml",
    "json": "feed-bockara.json"
   }
