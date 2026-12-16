@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 06:55",
+ "updated": "2026-12-16 03:01",
  "source": "https://dinhusbil.dso.empori.se/dsoApi/v1/objects",
  "feeds": {
   "Frillesås": {
@@ -8,12 +8,12 @@
    "json": "feed-frillesas.json"
   },
   "Jönköping": {
-   "count": 48,
+   "count": 46,
    "xml": "feed-jonkoping.xml",
    "json": "feed-jonkoping.json"
   },
   "Växjö": {
-   "count": 25,
+   "count": 26,
    "xml": "feed-vaxjo.xml",
    "json": "feed-vaxjo.json"
   },

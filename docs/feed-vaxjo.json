@@ -1,5 +1,28 @@
 [
  {
+  "vehicle_id": "1764024",
+  "title": "Adria MATRIX M 670 SC",
+  "make": "Adria",
+  "model": "MATRIX M 670 SC",
+  "year": 2017,
+  "body_style": "Övrig",
+  "condition": "Begagnad",
+  "mileage": "4000 mil",
+  "fuel_type": "",
+  "transmission": "Manuell",
+  "beds": 0,
+  "price": "0 SEK",
+  "regular_price": "",
+  "campaign": "",
+  "text": "2017 · Begagnad · 4000 mil ·  · Manuell",
+  "length": "",
+  "details": "Årsmodell 2017 · Begagnad · 4000 mil · Manuell",
+  "region": "Växjö",
+  "image_url": "https://hypermediasweden.github.io/dinhusbil-feed/img/1764024.jpg",
+  "image_url_original": "https://dinhusbil.dso.empori.se/i/UserFiles/Products/5381/3511806.jpg?mw=1150&mh=768&q=99&sf=1&bc=246,246,246",
+  "url": "https://dinhusbil.nu/husbilar?item=e8229d51-ded5-4f4e-9fe1-34cd72f4bbc4"
+ },
+ {
   "vehicle_id": "1642995",
   "title": "McLouis P700",
   "make": "McLouis",
